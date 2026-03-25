@@ -1,31 +1,39 @@
 # BDJ-Karukera-
 An association site, for students and collaborators, enabling them to easily navigate through the platform, in order to be updated. 
 
-## Target Users
-Students managing coursework and deadlines.
+## Target User
+Students and Collaborators of the association, but also potential members. 
 
 ## Features
-- Create tasks with title, due date, and priority
-- View all tasks in a list
-- Mark tasks as complete
-- Filter tasks by subject
-- Set priority levels (low / medium / high)
-- Have a dark/light mode
-- Translate button (French/English)
-- A streak tracker for every day goals
-- Days till major exams/Revision reminder
-- A leaderboard to compare your achievements with friends
+
+### Must Have
+- Feature 1: An informative home page, with a clear slogan and CTA buttons "Join Now" and "Rules"
+- Feature 2: Navigation Bar in order to surf through the different pages. 
+- Feature 3: Community page, for the users to publish their ideas/suggestions.
+- Feature 4: Games page, for general video games, board games sessions, and tournaments. 
+
+### Should Have
+- Feature 5: A dark/light mode, for the users. 
+- Feature 6: Translation button, French/English. 
+
+### Could Have
+- Feature 7: Authentification page for the members, only they can edit the community page.
+- Feature 8: Registration for events. 
+
+## Data Model
+- **User**: name, email, role (member vs visitor), preferences (theme + language), and registered Events (list of event IDs).
+- **Posts**: (Community page): id, authorId, content, createdAt, status (published/pending).
+- **Games/Events**: id, title, type (video game / board game / tournament), date, slots, registeredUsers.
+- **Preferences**: live on the User object, we're not seperating the entities for dark mode and language since they're just two fields (theme: light/dark,language:fr/en).
 
 ## Tech Stack
-Next.js (React framework)
-Deployed on Vercel
+- Next.js 14 (App Router)
+- TypeScript
+- Tailwind CSS
+- Deployed on Vercel
 
-## User Stories
+## Design
+[Figma link will go here]
 
--[ ]As a student, I want to filter my tasks by subject, so that I can visualise them easily.
--[ ]As a student, I want to have a calendar, so that I can track my due dates.
--[ ]As a student, I want to have the possibility to use dark mode, so that I can use the application during nighttime.
--[ ]As a student, I want to set priority levels, so that I know which tasks to work on first.
--[ ]As a student, I want to see a list of all my tasks, so that I have an overview of my workload.
--[ ]As a student, I want to be able to see my achievements, so that I can motivate myself.
--[ ]As a student, I want to be able to translate the text from french to english, so that I can understand the page's content.
+## Live Demo
+[Vercel URL will go here]
