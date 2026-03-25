@@ -1,10 +1,10 @@
 # BDJ-Karukera-
 An association site, for students and collaborators, enabling them to easily navigate through the platform, in order to be updated. 
 
-##Target Users
+## Target Users
 Students managing coursework and deadlines.
 
-##Features
+## Features
 - Create tasks with title, due date, and priority
 - View all tasks in a list
 - Mark tasks as complete
@@ -16,11 +16,11 @@ Students managing coursework and deadlines.
 - Days till major exams/Revision reminder
 - A leaderboard to compare your achievements with friends
 
-##Tech Stack
+## Tech Stack
 Next.js (React framework)
 Deployed on Vercel
 
-##User Stories
+## User Stories
 
 -[ ]As a student, I want to filter my tasks by subject, so that I can visualise them easily.
 -[ ]As a student, I want to have a calendar, so that I can track my due dates.
