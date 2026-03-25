@@ -36,4 +36,4 @@ Students and Collaborators of the association, but also potential members.
 https://www.figma.com/design/2Ww00tqkHHOJhv64TnlCHi/BDJ-Karukera?node-id=0-1&t=cVt0aRmoGVB2kWaD-1
 
 ## Live Demo
-[Vercel URL will go here]
+bdj-site-web.vercel.app
