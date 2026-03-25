@@ -33,7 +33,7 @@ Students and Collaborators of the association, but also potential members.
 - Deployed on Vercel
 
 ## Design
-[Figma link will go here]
+https://www.figma.com/design/2Ww00tqkHHOJhv64TnlCHi/BDJ-Karukera?node-id=0-1&t=cVt0aRmoGVB2kWaD-1
 
 ## Live Demo
 [Vercel URL will go here]
